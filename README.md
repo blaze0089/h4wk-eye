@@ -12,7 +12,7 @@ a version of Android, and play.
 ## Download
 
 Get the latest setup from [Releases](../../releases/latest) and run
-`H4WK EYe Setup.exe`. It is a small bootstrapper: it fetches the two bundled
+`H4WK.EYe.Setup.exe`. It is a small bootstrapper: it fetches the two bundled
 Android images from the same release, verifies them, and opens the installer,
 where you choose an install folder and the Android version. One download, one
 click - the images are fetched once, and from then on the install runs
