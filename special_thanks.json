@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "_readme": "Edit this file on GitHub to change the Credits 'Special Thanks'. No rebuild needed. Add people to \"thanks\" as: { \"name\": \"Name\", \"platform\": \"youtube\", \"url\": \"https://...\" } - platform is either \"youtube\" or \"discord\" and the emulator shows that icon next to the name. Optional \"note\" adds a short line after the name. Leave \"thanks\" empty to show the 'Special thanks will be added soon.' message.",
   "links": {
     "romulus_discord": "https://dsc.gg/romulus",
@@ -9,5 +9,8 @@
     "blazex_github": "https://github.com/blaze0089",
     "join": "https://dsc.gg/romulus"
   },
-  "thanks": []
+  "thanks": [
+    { "name": "Romulus", "platform": "youtube", "url": "https://youtube.com/@romulus_ff", "note": "Promoter" },
+    { "name": "Blaze-X", "platform": "discord", "url": "https://discord.gg/PzKAG83V7T", "note": "Founder" }
+  ]
 }
