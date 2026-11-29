@@ -11,13 +11,14 @@ a version of Android, and play.
 
 ## Download
 
-Get the latest setup from [Releases](../../releases/latest). Extract the archive,
-keep the files together, then run `Install H4WK EYe.cmd` and approve the
-administrator prompt. It stages the engine images and starts the installer,
-where you choose an install folder and the Android version.
+Get the latest setup from [Releases](../../releases/latest) and run
+`H4WK EYe Setup.exe`. It is a small bootstrapper: it fetches the two bundled
+Android images from the same release, verifies them, and opens the installer,
+where you choose an install folder and the Android version. One download, one
+click - the images are fetched once, and from then on the install runs
+completely offline.
 
-Windows 10 64-bit or newer, plus a GPU with Vulkan support. Setup does not need
-an internet connection - both engine images are bundled with the installer.
+Windows 10 64-bit or newer, plus a GPU with Vulkan support.
 
 ## Android versions
 
@@ -49,8 +50,10 @@ The installer lets you choose during setup:
 
 ## Updates
 
-New versions are published under [Releases](../../releases/latest). Download the
-new setup and run it over your existing install.
+New versions are published under [Releases](../../releases/latest). The
+emulator's Credits page has a **Check for updates** button: when a newer release
+exists it opens the latest setup, which installs over your existing install and
+keeps your instances.
 
 ## Credits
 
