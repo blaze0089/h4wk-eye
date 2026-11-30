@@ -275,6 +275,27 @@ its setup directly.
 
 ---
 
+## Feedback & Logs
+
+<p align="center">
+  <img src="docs/feedback.png" width="880" alt="Feedback & Logs">
+</p>
+
+Feedback & Logs is a Settings page, not a link that leaves the app. Write a short
+report, pick a category and severity, and describe what happened.
+
+<p align="center">
+  <img src="docs/feedback-logs.png" width="880" alt="Logs and attachments">
+</p>
+
+**Collect logs** gathers a diagnostic bundle from the host, the engine, the Windows
+system and the Android guest, running the individual commands in parallel so it
+finishes in seconds. Screenshots and other files can be attached, and **Send**
+uploads the message, the bundle and the attachments straight to the team. The
+button only shows a sending state while an upload is actually running.
+
+---
+
 ## Boot
 
 <p align="center">
@@ -306,8 +327,9 @@ runs fully offline after the initial download.
 1. Download **`H4WK.EYe.Setup.exe`** from the
    [latest release](../../releases/latest) and keep it somewhere with about 6 GB
    free.
-2. Run it. The bootstrapper downloads the bundled Android images, verifies every
-   part by SHA-256, and opens the installer.
+2. Run it. The bootstrapper downloads the installer pieces next to itself and
+   verifies every part by SHA-256. It installs nothing and launches nothing;
+   the finished `H4WK EYe Setup.exe` is left in the same folder for you to run.
 3. Approve the administrator prompt, choose **Android 13** (recommended) or
    **Android 9**, select an install folder and memory, then continue.
 4. Setup brands and tunes the install, then starts H4WK EYe with the launcher and
@@ -317,6 +339,16 @@ The setup is split into parts on the release page because of GitHub's per-file
 size limit, and GitHub converts spaces in asset names to dots. That is why the
 files are named `H4WK.EYe.Setup.part1`, `part2`, and so on. The bootstrapper
 handles all of it; you only run the `.exe`.
+
+---
+
+## Uninstalling
+
+Open **Settings > Apps > Installed apps** (or **Control Panel > Programs and
+Features**), find **H4WK EYe** and choose **Uninstall**. That opens the H4WK EYe
+uninstaller — the same window, branding, progress flow and intro video as the
+installer — which stops the engine, removes the install and clears the data it
+created. The vendor's own uninstall survey is never shown.
 
 ## Requirements
 
